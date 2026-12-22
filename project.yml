@@ -1,0 +1,20 @@
+name: ReveilMission
+targets:
+  ReveilMission:
+    type: application
+    platform: iOS
+    deploymentTarget: "26.0"
+    sources: [Sources]
+    scheme: {}
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: Réveil Mission
+        UILaunchScreen: {}
+        NSAlarmKitUsageDescription: Pour faire sonner ton réveil.
+        NSMotionUsageDescription: Pour compter tes pas pendant la mission.
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.monreveil.mission
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
