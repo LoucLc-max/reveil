@@ -1,4 +1,4 @@
-name: ReveilMission
+name: ReveilMissionname: ReveilMission
 targets:
   ReveilMission:
     type: application
@@ -11,6 +11,7 @@ targets:
       properties:
         CFBundleDisplayName: Réveil Mission
         UILaunchScreen: {}
+        UIBackgroundModes: [audio]
         NSAlarmKitUsageDescription: Pour faire sonner ton réveil.
         NSMotionUsageDescription: Pour compter tes pas pendant la mission.
     settings:
